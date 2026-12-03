@@ -6,6 +6,10 @@ A native Windows port of Dragon Ball: Raging Blast 2 (no emulator), with its own
 
 Open the link above and download **RB2_PC_Port_1.0.zip**, then follow **Installing** below.
 
+Or get it on RecompLauncher, which sets it up and keeps it updated for you:
+
+[![Get it on RecompLauncher](https://recomplauncher.com/assets/press/launcher/badge-dark.svg)](https://recomplauncher.com/game/rb2-pc-port)
+
 ## What you need
 
 - Windows 10 or 11 (64-bit). Linux / Steam Deck through Proton should work too.
@@ -23,12 +27,21 @@ Open the link above and download **RB2_PC_Port_1.0.zip**, then follow **Installi
 4. The launcher then downloads the game content by itself (music and interface art).
 5. Press **PLAY**.
 
+### With RecompLauncher
+
+Find **Dragon Ball Raging Blast 2 PC Port** in [RecompLauncher](https://recomplauncher.com/game/rb2-pc-port), install it and
+point it at your disc image when it asks. It downloads the port and its content and updates it by itself.
+
 ## Updates
 
 Open the launcher: when there is an update it shows an **Update** button. One press updates the launcher, the game
 and its content, downloading only what changed. Your saves, settings and mods are never touched.
 
 Versions 0.9.x are no longer updated: install 1.0 in a new folder.
+
+## Support
+
+If you'd like to support the project: [Patreon](https://www.patreon.com/KeepTryin)
 
 ## Notes
 
