@@ -2,7 +2,7 @@
 
 A native Windows port of Dragon Ball: Raging Blast 2 (no emulator), with its own launcher, updates and mod support.
 
-[![Join the community on Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/t5t6C7M7Wk)
+[![Join the community on Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/vtRWZEJ7fV)
 
 ## ⬇️ [Download the game (version 1.0)](https://github.com/Castlesea/rb2-pc-port/releases/latest)
 
@@ -43,7 +43,7 @@ Versions 0.9.x are no longer updated: install 1.0 in a new folder.
 
 ## Community
 
-Join the community on [Discord](https://discord.gg/t5t6C7M7Wk) for news, help and mods.
+Join the community on [Discord](https://discord.gg/vtRWZEJ7fV) for news, help and mods.
 
 ## Support
 
