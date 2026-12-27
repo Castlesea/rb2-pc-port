@@ -41,6 +41,11 @@ and its content, downloading only what changed. Your saves, settings and mods ar
 
 Versions 0.9.x are no longer updated: install 1.0 in a new folder.
 
+## Source code
+
+The launcher, mod manager, mod loader and effects are in this repository, with a game program that builds from them for Linux and Windows:
+see [README-source.md](README-source.md). No game files are included.
+
 ## Community
 
 Join the community on [Discord](https://discord.gg/vtRWZEJ7fV) for news, help and mods.
